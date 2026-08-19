@@ -26,13 +26,13 @@ The game supports addition, subtraction, multiplication, and division. Division 
 ### 1. Clone the repository
 
 ```bash
-git clone <your-repository-url>
+git clone https://github.com/shweshd/Timed-math-challenge.git
 ```
 
 ### 2. Open the project folder
 
 ```bash
-cd timed-math-challenge
+cd Timed-math-challenge
 ```
 
 ### 3. Run the program
